@@ -8,7 +8,7 @@ This repository holds the **website** and the **Android app**. Both run on one s
 server/   API + database (Node.js, SQLite). Serves the website too.
 web/      Website (React). Buyer, farmer, rider and admin views in one mobile-first site.
 app/      Android app (Capacitor): the same website build in a native shell, talking to the same server.
-docs/     How it fits together, and what is not built yet.
+docs/     Pilot playbook (pilot-playbook.md), how it fits together, and what is not built yet.
 tools/    Pilot tools (WhatsApp templates, catalogue, tracker)  ← added by the pilot work
 ```
 

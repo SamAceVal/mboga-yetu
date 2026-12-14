@@ -272,7 +272,7 @@ The times below are a starting point. Adjust after the week 2 rehearsal. Vendors
 | 6:00–7:00 am | Week 3: rider collects at farms, weighed there. Week 4: farmers drop at point, you weigh and pack | Rider, helper | Log pickup times and weights |
 | 7:00–8:30 am | **Vendor deliveries** | Rider | Rider sends a photo at each drop |
 | 9:00 am–12:00 pm | **Household deliveries** | Rider | Rider sends a photo at each drop |
-| On delivery | Buyer checks and replies "Nimepokea" (received) or reports a problem within 1 hour | Buyer | Delivery confirmation template |
+| On delivery | Buyer checks and replies RECEIVED (NIMEPOKEA) or PROBLEM (SHIDA) within 1 hour | Buyer | Delivery confirmation template |
 | Same day, after confirmation | Pay farmer for confirmed orders; pay riders for the day's trips | You | M-PESA; log payout |
 | Evening | Update the log; note problems | You and helper | Order log |
 
@@ -280,7 +280,7 @@ The times below are a starting point. Adjust after the week 2 rehearsal. Vendors
 - **No payment, no order.** Only paid orders go to farmers.
 - If a farmer cannot fill an order, offer the buyer another farm's produce or a refund, that evening.
 - If the buyer does not reply within 2 hours of delivery and there is a delivery photo, treat it as confirmed and pay the farmer.
-- Number every order: town letter + date + number, for example `E-1712-04` for Eldoret, 17 December, order 4.
+- Number every order with the tracker's order IDs, for example `EL-0001` for Eldoret (see `tools/data-model.md`).
 
 ---
 
@@ -483,16 +483,18 @@ Checked in December 2026; confirm fees and steps with each office. This is not l
 
 ## 16. After the pilot: Android app and website
 
-If the pilot works, an **Android app** and a **website** come next. They will run **alongside** the WhatsApp and M-PESA system, not replace it on day one. Buyers and farmers who prefer WhatsApp, or who use basic phones, keep ordering the way they did in the pilot, while the app and website take over the routine work (orders, payments, payouts, records) behind the scenes.
+An **Android app** and a **website** will run **alongside** the WhatsApp and M-PESA system, not replace it. Buyers and farmers who prefer WhatsApp, or who use basic phones, keep ordering the way they did in the pilot. The helper enters their orders in the same system, and the app takes over the routine work (orders, payments, payouts, records) behind the scenes.
 
-The app will not be designed until after the go or no-go review. What the pilot should do now is make that later step easy:
+An early version already exists in this repository (`server/`, `web/`, `app/`; see the [README](../README.md) and [architecture.md](architecture.md)). It uses the same order statuses and IDs as the pilot tracker, and can import the tracker. **Run the pilot on WhatsApp and the tracker as planned.** Decide whether to put the app in front of real users at the go or no-go review, once you have the numbers.
 
-- **Keep the order log clean and consistent.** The same order numbers, column names and units every day, so the pilot data can later be imported as the first records of the app.
-- **Note every manual step that hurts.** Keep a running list of the tasks that take you or the helpers the most time (matching orders to farmers, planning routes, reconciling M-PESA). That list becomes the first feature list for the app.
+What the pilot should do now to make that step easy:
+
+- **Keep the tracker clean and consistent.** Same order IDs, column names and units every day, so the pilot data imports cleanly as the app's first records.
+- **Note every manual step that hurts.** Keep a running list of the tasks that take you or the helpers the most time (matching orders to farmers, planning routes, reconciling M-PESA). That list sets what the app must do well first.
 - **Ask about phones and habits.** In the end-of-week feedback, ask farmers, buyers and riders whether they would use an Android app, a website, or would rather stay on WhatsApp or SMS.
-- **Keep what makes Mboga Yetu different.** The visible price split, payment released on confirmed delivery, and the named farm on every item must carry straight into the app and website.
+- **Keep what makes Mboga Yetu different.** The visible price split, payment released on confirmed delivery, and the named farm on every item carry straight into the app and website.
 
-The concept note already lists what the build will need: farmer, buyer, rider and admin views; SMS or USSD for farmers on basic phones; M-PESA Daraja for automatic payments and payouts; and hosting, a database and a domain.
+Still needed before a full launch: SMS or USSD for farmers on basic phones, M-PESA Daraja for automatic payments and payouts (needs the till or Paybill shortcode), hosting and a domain, and a lawyer's view on holding buyer money.
 
 ---
 
