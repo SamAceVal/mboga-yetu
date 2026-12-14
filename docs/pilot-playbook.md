@@ -27,6 +27,7 @@ The pilot answers one question: **can we pay farmers at least 15% more than brok
 13. [End of week 4: the go or no-go review](#13-end-of-week-4-the-go-or-no-go-review)
 14. [Registration and compliance checklist](#14-registration-and-compliance-checklist)
 15. [Risks and how to handle them](#15-risks-and-how-to-handle-them)
+16. [After the pilot: Android app and website](#16-after-the-pilot-android-app-and-website)
 
 ---
 
@@ -441,7 +442,7 @@ Set aside a full day after week 4. Bring the log, the scorecards for both towns 
 
 **3. Pick where to grow first.** The concept is to grow in the stronger town first. Nanyuki stays for a later round.
 
-**4. Decide what to build next.** Only if the pilot works, plan the app (farmer, buyer, rider and admin views; SMS or USSD for farmers on basic phones; M-PESA Daraja for automatic payments). Before that, confirm with a lawyer how to hold buyer money.
+**4. Decide what to build next.** Only if the pilot works, plan the Android app and website (see [section 16](#16-after-the-pilot-android-app-and-website)). Before that, confirm with a lawyer how to hold buyer money.
 
 **5. Thank everyone.** Tell farmers, buyers and riders what happens next, even if it is "we are pausing".
 
@@ -477,6 +478,21 @@ Checked in December 2026; confirm fees and steps with each office. This is not l
 | Spoilage | Over 5% | Shorten time from harvest to delivery; drop delicate crops; use shade and crates, not sacks |
 | Helper mistakes with money | Log and till do not match | Daily reconciliation; only you send payouts |
 | Too much work for one person across two towns | You are behind on the log or payouts | Cut the household numbers before cutting quality; the helper takes over more of the order line |
+
+---
+
+## 16. After the pilot: Android app and website
+
+If the pilot works, an **Android app** and a **website** come next. They will run **alongside** the WhatsApp and M-PESA system, not replace it on day one. Buyers and farmers who prefer WhatsApp, or who use basic phones, keep ordering the way they did in the pilot, while the app and website take over the routine work (orders, payments, payouts, records) behind the scenes.
+
+The app will not be designed until after the go or no-go review. What the pilot should do now is make that later step easy:
+
+- **Keep the order log clean and consistent.** The same order numbers, column names and units every day, so the pilot data can later be imported as the first records of the app.
+- **Note every manual step that hurts.** Keep a running list of the tasks that take you or the helpers the most time (matching orders to farmers, planning routes, reconciling M-PESA). That list becomes the first feature list for the app.
+- **Ask about phones and habits.** In the end-of-week feedback, ask farmers, buyers and riders whether they would use an Android app, a website, or would rather stay on WhatsApp or SMS.
+- **Keep what makes Mboga Yetu different.** The visible price split, payment released on confirmed delivery, and the named farm on every item must carry straight into the app and website.
+
+The concept note already lists what the build will need: farmer, buyer, rider and admin views; SMS or USSD for farmers on basic phones; M-PESA Daraja for automatic payments and payouts; and hosting, a database and a domain.
 
 ---
 
