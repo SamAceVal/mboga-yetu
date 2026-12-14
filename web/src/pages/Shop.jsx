@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { api, ksh, post } from '../api.js';
 import { useSession } from '../App.jsx';
-import { Err, useAction, useLoad } from '../ui.jsx';
+import { cropPhoto, Err, useAction, useLoad } from '../ui.jsx';
 
 export default function Shop() {
   const { me, meta } = useSession();
@@ -44,7 +44,10 @@ export default function Shop() {
         {cat && items.length === 0 && <p>No produce listed for this day yet. Check back after 5 pm.</p>}
         {Object.entries(byCrop).map(([crop, list]) => (
           <div key={crop} className="crop">
-            <h2>{crop}</h2>
+            <div className="crop-head">
+              {cropPhoto(crop) ? <img src={cropPhoto(crop)} alt="" loading="lazy" /> : <span className="crop-dot">🥬</span>}
+              <h2>{crop}</h2>
+            </div>
             {list.map((i) => (
               <div key={i.id} className="listing">
                 <div>

@@ -1,3 +1,4 @@
+import photos from './photos.json';
 import { useEffect, useState, useCallback } from 'react';
 import { ksh } from './api.js';
 
@@ -87,3 +88,10 @@ export function Tabs({ tabs, value, onChange }) {
     </nav>
   );
 }
+
+
+/** Path of a sample photo, or null if it hasn't been downloaded (see scripts/fetch-stock-photos.mjs). */
+export function photo(slot) {
+  return photos[slot] ? `./img/${slot}.jpg` : null;
+}
+export const cropPhoto = (crop) => photo('crop-' + crop.toLowerCase().trim().replace(/\s+/g, '-'));

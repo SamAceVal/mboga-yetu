@@ -1,0 +1,16 @@
+{
+  "_about": "Stock photos for the website and app, from Pixabay (free under the Pixabay Content License). Run `node scripts/fetch-stock-photos.mjs` with PIXABAY_API_KEY set, or the 'Fetch stock photos' GitHub Action. Set an id to pin a specific photo; leave it null to take the best match for the query.",
+  "photos": [
+    { "slot": "hero", "query": "african vegetable market", "id": null },
+    { "slot": "farm", "query": "kenya farm vegetables", "id": null },
+    { "slot": "rider", "query": "motorcycle delivery africa", "id": null },
+    { "slot": "crop-sukuma-wiki", "query": "kale leaves", "id": null },
+    { "slot": "crop-cabbage", "query": "cabbage", "id": null },
+    { "slot": "crop-tomatoes", "query": "tomatoes", "id": null },
+    { "slot": "crop-onions", "query": "red onions", "id": null },
+    { "slot": "crop-potatoes", "query": "potatoes", "id": null },
+    { "slot": "crop-carrots", "query": "carrots", "id": null },
+    { "slot": "crop-spinach", "query": "spinach leaves", "id": null },
+    { "slot": "crop-managu", "query": "green leafy vegetables bunch", "id": null }
+  ]
+}

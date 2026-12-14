@@ -89,3 +89,12 @@ pre.wa { white-space: pre-wrap; background: #f0f4ef; padding: 10px; border-radiu
   .top nav { width: 100%; }
   .top a:first-child { margin-left: 0; }
 }
+
+/* Sample photos */
+.hero { width: calc(100% + 28px); margin: -14px -14px 10px; height: 170px; object-fit: cover; border-radius: 12px 12px 0 0; display: block; }
+.crop-head { display: flex; align-items: center; gap: 10px; }
+.crop-head img { width: 56px; height: 56px; object-fit: cover; border-radius: 10px; }
+.crop-dot { width: 56px; height: 56px; display: grid; place-items: center; background: var(--green-light); border-radius: 10px; font-size: 1.6rem; }
+.how { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; font-size: 0.8rem; color: var(--muted); }
+.how li { display: flex; flex-direction: column; gap: 4px; }
+.how img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; }

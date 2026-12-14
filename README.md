@@ -81,6 +81,12 @@ The `Dockerfile` builds the website and runs the server in one container, with t
 
 Before real users: plug an SMS provider into `server/src/auth.js` (login codes are only shown on screen in test mode) and set `SMS_MODE` to something other than `dev`.
 
+## Sample photos
+
+The website and app show sample stock photos from [Pixabay](https://pixabay.com/) (free under the Pixabay Content License): a hero picture, one picture per crop, a farm and a boda rider. They are listed in `web/scripts/stock-photos.json` and credited in `web/public/img/CREDITS.md`.
+
+To download them, add a free Pixabay API key (https://pixabay.com/api/docs/) as the repository secret `PIXABAY_API_KEY`, then run **Actions > Fetch stock photos > Run workflow**. It saves the photos into the repo. Pages work without them and show a plain placeholder. Replace them with photos of your own farms whenever you have them, using the same file names.
+
 ## Android app
 
 The app is the website build in a Capacitor shell, so every change to `web/` reaches both.
