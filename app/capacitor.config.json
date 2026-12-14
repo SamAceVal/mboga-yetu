@@ -1,0 +1,8 @@
+{
+  "appId": "ke.mbogayetu.app",
+  "appName": "Mboga Yetu",
+  "webDir": "../web/dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}

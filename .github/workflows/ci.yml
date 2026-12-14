@@ -1,0 +1,18 @@
+name: CI
+on:
+  push:
+    paths: ['server/**', 'web/**', '.github/workflows/ci.yml']
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - run: npm ci
+        working-directory: server
+      - run: npm test
+        working-directory: server
+      - run: npm ci && npm run build
+        working-directory: web

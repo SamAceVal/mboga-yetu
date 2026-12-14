@@ -1,0 +1,21 @@
+{
+  "name": "mboga-yetu-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mboga Yetu API: shared by the website and the Android app",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning src/index.js",
+    "dev": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning --watch src/index.js",
+    "seed": "node --disable-warning=ExperimentalWarning scripts/seed-demo.js",
+    "import-tracker": "node --disable-warning=ExperimentalWarning scripts/import-tracker.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}

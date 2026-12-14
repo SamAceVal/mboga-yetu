@@ -1,0 +1,35 @@
+# Builds the Android app (debug APK) on every push to main that touches the app or website.
+# Download it from the run's "Artifacts" section and install it on a phone.
+# Set the repository variable API_URL (Settings > Secrets and variables > Actions > Variables)
+# to the HTTPS address of the running server, e.g. https://api.mbogayetu.co.ke
+name: Android APK
+on:
+  push:
+    branches: [main]
+    paths: ['app/**', 'web/**', '.github/workflows/android.yml']
+  workflow_dispatch:
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: 21 }
+      - uses: android-actions/setup-android@v3
+      - name: Build website for the app
+        working-directory: web
+        env:
+          VITE_API_URL: ${{ vars.API_URL }}
+        run: npm ci && npm run build
+      - name: Copy into the Android project
+        working-directory: app
+        run: npm ci && npx cap sync android
+      - name: Build APK
+        working-directory: app/android
+        run: ./gradlew assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v5
+        with:
+          name: mboga-yetu-debug-apk
+          path: app/android/app/build/outputs/apk/debug/app-debug.apk
